@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TW 아바타 시뮬레이터</title>
+<style>
+  html, body { min-height: 100%; }
+  body { margin: 0; background: linear-gradient(135deg, #eef6f3, #f7faf8 55%, #eaf3ef); }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="js/local.js"></script>
+<script src="js/compose.js"></script>
+<script src="js/app.js"></script>
+<script>TWAvatarSim.mount(document.getElementById('app'), { css: 'css/app.css', data: 'data/', tdb: 'data/tdb/' });</script>
+</body>
+</html>
